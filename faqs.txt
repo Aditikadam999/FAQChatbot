@@ -1,0 +1,14 @@
+What is Python?
+Python is a high-level programming language used for web development, data science, and AI.
+
+What is NLP?
+NLP stands for Natural Language Processing.
+
+What is a chatbot?
+A chatbot is a program that simulates conversation with users.
+
+What is machine learning?
+Machine learning allows systems to learn from data.
+ 
+
+
